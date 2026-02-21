@@ -98,9 +98,9 @@ src/
 │   │   └── ExceptionMiddleware.cs    # Global exception handler
 │   ├── Program.cs
 │   └── Walley.Checkout.Api.csproj
-├── Walley.Checkout.Api.Tests/
-│   ├── RefundServiceTests.cs         # Example tests (for reference)
-│   └── Walley.Checkout.Api.Tests.csproj
+└── Walley.Checkout.Api.Tests/
+    ├── RefundServiceTests.cs         # Example tests (for reference)
+    └── Walley.Checkout.Api.Tests.csproj
 ```
 
 ## Tips
