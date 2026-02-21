@@ -5,3 +5,9 @@
 Separate domain models from API. Right now we need to consider the shape of the API when updating the "domain" models.
 
 Document all response types and status codes in the OpenAPI specification.
+
+`CancellationToken`s are never a bad idea.
+
+Use an injected `TimeProvider`. This will help reduce flakey unit tests as the tests no longer rely on actual wall time.
+
+Non of the `OrderServiceTests` are very interesting, because there's no interesting logic in the `OrderService`.
