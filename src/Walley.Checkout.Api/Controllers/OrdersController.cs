@@ -34,10 +34,8 @@ public class OrdersController : ControllerBase
     [HttpGet("{id}")]
     public async Task<ActionResult<Order>> GetById(string id)
     {
-        // Task 4: This error handling needs improvement.
-        // Right now any issue results in a generic 500 from the exception middleware.
         var order = await _orderService.GetOrderByIdAsync(id);
-        return Ok(order);
+        return order != null ? Ok(order) : NotFound();
     }
 
     /// <summary>
